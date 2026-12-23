@@ -15,3 +15,5 @@ Daily practical briefings for IT systems administrators, sysadmins, helpdesk Tie
 - Friday: Network security, firewalls and disaster recovery
 - Saturday: AI tools and automation for IT admins
 - Sunday: Weekly tech news and SysAdmin wrap-up
+
+Cover artwork: cover.jpg
