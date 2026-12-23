@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tech Life: IT Administrator Podcast</title>
+    <link>https://intunelife.github.io/TechLife_IT_Administrator_Podcast/</link>
+    <atom:link href="https://intunelife.github.io/TechLife_IT_Administrator_Podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily practical briefings for IT systems administrators, sysadmins, network engineers, and cloud and security administrators.</description>
+    <language>en</language>
+    <copyright>Sukhesh</copyright>
+    <itunes:author>Sukhesh</itunes:author>
+    <itunes:owner>
+      <itunes:name>Sukhesh</itunes:name>
+      <itunes:email>sukhesh.india@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>sukhesh.india@gmail.com (Sukhesh)</managingEditor>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://intunelife.github.io/TechLife_IT_Administrator_Podcast/cover.jpg"/>
+    <image>
+      <url>https://intunelife.github.io/TechLife_IT_Administrator_Podcast/cover.jpg</url>
+      <title>Tech Life: IT Administrator Podcast</title>
+      <link>https://intunelife.github.io/TechLife_IT_Administrator_Podcast/</link>
+    </image>
+    <item>
+      <title>AWS Cloud Wednesday: Securing AI Agents with IAM</title>
+      <description>Tech Life: IT Administrator Podcast examines AWS agent and workload identity in IAM, short-lived credentials, Greenlight and Continuum guardrails, least-privilege design, pilot-ring rollout, rollback planning, and the IAM policy simulation command administrators can use before giving AI agents production access.</description>
+      <pubDate>Wed, 23 Dec 2026 10:09:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1061941173669906/52feb339-ebf3-4036-8b49-0d27aa4d5192/ep-3a4a63c8-8ea9-40af-9c73-f8745d34a5da.mp3" length="10027748" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-life-it-administrator-2026-12-23-aws-iam</guid>
+      <itunes:author>Sukhesh</itunes:author>
+      <itunes:duration>625</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://intunelife.github.io/TechLife_IT_Administrator_Podcast/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
