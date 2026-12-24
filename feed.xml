@@ -25,6 +25,17 @@
       <link>https://intunelife.github.io/TechLife_IT_Administrator_Podcast/</link>
     </image>
     <item>
+      <title>Azure Thursday: Entra Passkeys Before SMS Codes Retire</title>
+      <description>Tech Life: IT Administrator Podcast explains Microsoft Entra ID passkeys by default, the 1 February 2027 retirement of Microsoft-provided SMS and voice authentication, who faces a blocking registration prompt, pilot-ring rollout, Conditional Access and recovery testing, telephony exceptions, and the Graph PowerShell registration report administrators should run now.</description>
+      <pubDate>Thu, 24 Dec 2026 04:15:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1061941173669906/52feb339-ebf3-4036-8b49-0d27aa4d5192/ep-60d0221e-e98b-4a4c-b2f1-ccfc6e0b3555.mp3" length="10409828" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-life-it-administrator-2026-12-24-azure-entra-passkeys</guid>
+      <itunes:author>Sukhesh</itunes:author>
+      <itunes:duration>649</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://intunelife.github.io/TechLife_IT_Administrator_Podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>AWS Cloud Wednesday: Securing AI Agents with IAM</title>
       <description>Tech Life: IT Administrator Podcast examines AWS agent and workload identity in IAM, short-lived credentials, Greenlight and Continuum guardrails, least-privilege design, pilot-ring rollout, rollback planning, and the IAM policy simulation command administrators can use before giving AI agents production access.</description>
       <pubDate>Wed, 23 Dec 2026 10:09:00 GMT</pubDate>
