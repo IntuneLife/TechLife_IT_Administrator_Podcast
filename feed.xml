@@ -6,6 +6,7 @@
     <title>Tech Life: IT Administrator Podcast</title>
     <link>https://intunelife.github.io/TechLife_IT_Administrator_Podcast/</link>
     <atom:link href="https://intunelife.github.io/TechLife_IT_Administrator_Podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:new-feed-url>https://anchor.fm/s/11bd3c9dc/podcast/rss</itunes:new-feed-url>
     <description>Daily practical briefings for IT systems administrators, sysadmins, network engineers, and cloud and security administrators.</description>
     <language>en</language>
     <copyright>Sukhesh</copyright>
